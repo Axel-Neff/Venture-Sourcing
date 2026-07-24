@@ -1,0 +1,42 @@
+name: Weekly Signal Scan
+
+on:
+  schedule:
+    # 07:00 America/New_York. GitHub cron is UTC; 11:00 UTC = 07:00 EDT.
+    # (During EST/winter this lands at 06:00 local — adjust to '0 12 * * 1' if you want a fixed 07:00 year-round.)
+    - cron: "0 11 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run weekly scan
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: claude-sonnet-5
+        run: python scripts/weekly_scan.py
+
+      - name: Commit refreshed data and brief
+        run: |
+          git config user.name "signal-desk-bot"
+          git config user.email "actions@github.com"
+          git add data/data.json reports/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Weekly signal scan: $(date -u +%Y-%m-%d)"
+            git push
+          fi
