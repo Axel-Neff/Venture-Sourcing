@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "generated": "2026-07-24",
+    "week": "W30 2026",
+    "next_run": "2026-07-27",
+    "cycle_day": "Wed",
+    "summary": "Non-human identity and digital accessibility remain the fastest-climbing new entrants. Vibe-coding security tooling moved from emerging to strong on fresh flaw data (91.5% of vibe-coded apps carry a vulnerability)."
+  },
+  "metrics": {
+    "tracked": 30,
+    "go": 4,
+    "validating": 4,
+    "arbitrage_scored": 9,
+    "sources": 21,
+    "new_this_week": 6
+  },
+  "signals": [
+    { "rank": 1, "name": "AI voice agent platform", "category": "B2B SaaS", "score": 93, "verdict": "go", "trend": "flat" },
+    { "rank": 2, "name": "AI prior authorization", "category": "Healthcare", "score": 93, "verdict": "go", "trend": "flat" },
+    { "rank": 3, "name": "Stablecoin payment rails", "category": "Fintech", "score": 87, "verdict": "go", "trend": "up" },
+    { "rank": 4, "name": "AI agent governance", "category": "Infrastructure", "score": 87, "verdict": "go", "trend": "up" },
+    { "rank": 5, "name": "Non-human identity management", "category": "Infrastructure", "score": 80, "verdict": "validate", "trend": "new" },
+    { "rank": 6, "name": "Digital accessibility remediation", "category": "GovTech", "score": 78, "verdict": "validate", "trend": "new" },
+    { "rank": 7, "name": "Vibe-coding security layer", "category": "Infrastructure", "score": 76, "verdict": "validate", "trend": "up" },
+    { "rank": 8, "name": "Agentic commerce engine", "category": "B2B SaaS", "score": 80, "verdict": "validate", "trend": "flat" }
+  ],
+  "arbitrage": [
+    { "product": "Chat-first agentic commerce", "origin": "India", "score": 33, "verdict": "real" },
+    { "product": "Compliance workflow automation", "origin": "Germany", "score": 32, "verdict": "real" },
+    { "product": "AI insurance underwriting", "origin": "UK", "score": 31, "verdict": "needs" },
+    { "product": "Live commerce infrastructure", "origin": "South Korea", "score": 30, "verdict": "needs" }
+  ],
+  "categories": [
+    { "name": "B2B SaaS", "count": 8 },
+    { "name": "Healthcare", "count": 5 },
+    { "name": "Fintech", "count": 4 },
+    { "name": "Infrastructure", "count": 5 },
+    { "name": "GovTech", "count": 3 },
+    { "name": "Lateral Arb", "count": 4 },
+    { "name": "Emerging", "count": 1 }
+  ],
+  "radar": [
+    { "axis": "Pain", "value": 0.93 },
+    { "axis": "Intent", "value": 0.78 },
+    { "axis": "Budget", "value": 0.62 },
+    { "axis": "Momentum", "value": 0.71 },
+    { "axis": "Trigger", "value": 0.83 }
+  ],
+  "movers": [
+    { "name": "Non-human identity management", "note": "Oasis $120M Series B; Cisco acquiring Astrix ($250-350M). $392M in agentic-AI security funding around RSAC 2026.", "direction": "up" },
+    { "name": "Digital accessibility remediation", "note": "ADA WCAG 2.1 AA deadline hit Apr 24; market $897M to $1.9B in 2026; remediation tools growing 29%+ CAGR.", "direction": "up" },
+    { "name": "Vibe-coding security layer", "note": "91.5% of vibe-coded apps carry a flaw; 63% of users are non-developers. Picks-and-shovels wedge open.", "direction": "up" },
+    { "name": "Quantum commercial software", "note": "McKinsey declared a commercial tipping point; $12.6B private investment in 2025 (6.3x YoY).", "direction": "watch" }
+  ],
+  "sources": [
+    { "name": "Google Trends", "cadence": "2x/wk", "tier": 1 },
+    { "name": "Reddit", "cadence": "3x/wk", "tier": 1 },
+    { "name": "G2 / Capterra", "cadence": "2x/wk", "tier": 1 },
+    { "name": "Job postings", "cadence": "2x/wk", "tier": 1 },
+    { "name": "YC RFS", "cadence": "monthly", "tier": 2 },
+    { "name": "Stripe letters", "cadence": "quarterly", "tier": 2 },
+    { "name": "McKinsey / BCG / Bain", "cadence": "monthly", "tier": 2 },
+    { "name": "App Store reviews", "cadence": "2x/wk", "tier": 3 },
+    { "name": "Federal Register", "cadence": "weekly", "tier": 3 },
+    { "name": "Exploding Topics", "cadence": "weekly", "tier": 3 },
+    { "name": "AppMagic", "cadence": "2x/wk", "tier": 4 },
+    { "name": "Similarweb Digital 100", "cadence": "weekly", "tier": 4 },
+    { "name": "Dealroom", "cadence": "weekly", "tier": 4 },
+    { "name": "Challenge.gov", "cadence": "weekly", "tier": 3 },
+    { "name": "SAM.gov", "cadence": "2x/wk", "tier": 3 },
+    { "name": "DIU", "cadence": "bi-weekly", "tier": 3 },
+    { "name": "DARPA", "cadence": "monthly", "tier": 3 },
+    { "name": "SBIR/STTR", "cadence": "quarterly", "tier": 3 },
+    { "name": "AFWERX", "cadence": "monthly", "tier": 3 },
+    { "name": "USAspending.gov", "cadence": "weekly", "tier": 3 },
+    { "name": "IdeaBrowser", "cadence": "2x/wk", "tier": 5 }
+  ]
+}
